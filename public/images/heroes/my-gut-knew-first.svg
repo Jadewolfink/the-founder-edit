@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700">
+  <defs>
+    <linearGradient id="bg26" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f2a33"/>
+      <stop offset="1" stop-color="#3d5260"/>
+    </linearGradient>
+    <filter id="grain26">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.04 0"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="700" fill="url(#bg26)"/>
+
+  <!-- rain -->
+  <g stroke="#edebdf" stroke-opacity="0.28" stroke-width="2" stroke-linecap="round">
+    <line x1="180" y1="60" x2="168" y2="110"/><line x1="300" y1="180" x2="288" y2="230"/>
+    <line x1="420" y1="40" x2="408" y2="90"/><line x1="250" y1="380" x2="238" y2="430"/>
+    <line x1="140" y1="520" x2="128" y2="570"/><line x1="380" y1="560" x2="368" y2="610"/>
+    <line x1="520" y1="250" x2="508" y2="300"/><line x1="560" y1="480" x2="548" y2="530"/>
+    <line x1="1080" y1="70" x2="1068" y2="120"/><line x1="1200" y1="230" x2="1188" y2="280"/>
+    <line x1="1330" y1="90" x2="1318" y2="140"/><line x1="1450" y1="300" x2="1438" y2="350"/>
+    <line x1="1120" y1="470" x2="1108" y2="520"/><line x1="1290" y1="540" x2="1278" y2="590"/>
+    <line x1="1480" y1="560" x2="1468" y2="610"/><line x1="1020" y1="330" x2="1008" y2="380"/>
+    <line x1="660" y1="40" x2="648" y2="90"/><line x1="900" y1="30" x2="888" y2="80"/>
+  </g>
+
+  <!-- umbrella -->
+  <path d="M600 300 Q 800 120 1000 300 Q 966 282 933 300 Q 900 282 866 300 Q 833 282 800 300 Q 767 282 734 300 Q 700 282 667 300 Q 634 282 600 300 Z"
+        fill="#c99a4e" fill-opacity="0.22" stroke="#edebdf" stroke-width="5" stroke-linejoin="round"/>
+  <line x1="800" y1="190" x2="800" y2="168" stroke="#edebdf" stroke-width="5" stroke-linecap="round"/>
+  <path d="M800 300 L 800 470" stroke="#edebdf" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- phone, sheltered under the umbrella -->
+  <rect x="740" y="380" width="120" height="210" rx="18" fill="#1f2a33" stroke="#edebdf" stroke-width="5"/>
+  <line x1="785" y1="400" x2="815" y2="400" stroke="#edebdf" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  <text x="800" y="500" text-anchor="middle" font-family="Georgia, serif" font-size="64" fill="#c99a4e">?</text>
+
+  <!-- gentle ring waves -->
+  <g fill="none" stroke="#c99a4e" stroke-linecap="round" opacity="0.7">
+    <path d="M880 430 Q 905 485 880 540" stroke-width="4"/>
+    <path d="M910 410 Q 945 485 910 560" stroke-width="3" opacity="0.6"/>
+    <path d="M720 430 Q 695 485 720 540" stroke-width="4"/>
+    <path d="M690 410 Q 655 485 690 560" stroke-width="3" opacity="0.6"/>
+  </g>
+
+  <!-- ground / puddle -->
+  <ellipse cx="800" cy="630" rx="260" ry="16" fill="none" stroke="#edebdf" stroke-opacity="0.35" stroke-width="3"/>
+
+  <rect width="1600" height="700" filter="url(#grain26)"/>
+</svg>
