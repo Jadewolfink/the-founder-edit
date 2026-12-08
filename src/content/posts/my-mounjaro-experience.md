@@ -2,6 +2,7 @@
 title: "It Was Never About Discipline"
 description: "I was stuck at 60kg for years. After seven weekly Mounjaro injections with my doctor, I'm at 55kg. Here's what it felt like, the side effects, the hair loss, and what I'd tell a friend."
 date: 2026-10-23
+related: ["my-startup-journey-and-its-negative-impact-on-my-health", "i-finally-signed-up-for-counselling"]
 category: wellbeing
 hero: /images/heroes/my-mounjaro-experience.svg
 ---

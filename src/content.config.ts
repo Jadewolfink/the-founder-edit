@@ -14,6 +14,8 @@ const posts = defineCollection({
     date: z.coerce.date(),
     category: z.enum(['entrepreneurship', 'wellbeing']),
     hero: z.string().optional(),
+    // Optional: slugs of posts to suggest at the end of this one, in order. Filled up automatically if fewer than 3.
+    related: z.array(z.string()).optional(),
     // Drafts show on the dev server with a DRAFT tag but are never published.
     draft: z.boolean().default(false),
   }),

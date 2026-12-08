@@ -7,6 +7,7 @@ export function remarkReadingTime() {
     visit(tree, ['text', 'inlineCode'], (node) => {
       words += node.value.split(/\s+/).filter(Boolean).length;
     });
+    data.astro.frontmatter.words = words;
     data.astro.frontmatter.minutesRead = Math.max(1, Math.round(words / 220));
   };
 }

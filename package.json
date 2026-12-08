@@ -3,17 +3,20 @@
   "type": "module",
   "version": "1.0.0",
   "private": true,
-  "description": "The Founder Edit — Wen's personal blog at yuhwen.com",
+  "description": "The Founder Edit \u2014 Wen's personal blog at yuhwen.com",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "new-post": "node scripts/new-post.mjs"
+    "new-post": "node scripts/new-post.mjs",
+    "prebuild": "node scripts/og-images.mjs",
+    "predev": "node scripts/og-images.mjs"
   },
   "dependencies": {
     "@astrojs/rss": "4.0.19",
     "@astrojs/sitemap": "3.7.4",
     "@fontsource-variable/source-serif-4": "5.3.1",
+    "@resvg/resvg-js": "2.6.2",
     "astro": "5.18.2",
     "unist-util-visit": "5.0.0"
   },

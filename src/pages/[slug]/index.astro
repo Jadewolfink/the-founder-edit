@@ -2,35 +2,46 @@
 import Base from '../../layouts/Base.astro';
 import { render } from 'astro:content';
 import { CATEGORIES } from '../../content.config';
-import { getPosts, navOrder, longDate } from '../../lib/posts';
+import { getPosts, navOrder, longDate, relatedPosts } from '../../lib/posts';
 
 export async function getStaticPaths() {
   const posts = navOrder(await getPosts());
   return posts.map((post, i) => ({
     params: { slug: post.id },
-    props: { post, newer: posts[i - 1], older: posts[i + 1] },
+    props: { post, newer: posts[i - 1], older: posts[i + 1], related: relatedPosts(post, posts) },
   }));
 }
 
-const { post, newer, older } = Astro.props;
+const { post, newer, older, related } = Astro.props;
 const { Content, remarkPluginFrontmatter } = await render(post);
 const { title, description, date, category, hero, draft } = post.data;
 const site = Astro.site!.toString().replace(/\/$/, '');
+const ogImage = hero ? `/og/${post.id}.png` : undefined;
+const published = date.toISOString().slice(0, 10);
 
 const blogPosting = {
   '@context': 'https://schema.org',
   '@type': 'BlogPosting',
   headline: title,
   description,
-  datePublished: date.toISOString().slice(0, 10),
+  datePublished: published,
+  dateModified: published,
+  inLanguage: 'en',
+  articleSection: CATEGORIES[category],
+  wordCount: remarkPluginFrontmatter.words,
   author: { '@type': 'Person', name: 'Yuhwen Foong', url: `${site}/about/` },
   publisher: { '@type': 'Person', name: 'Yuhwen Foong' },
   mainEntityOfPage: `${site}/${post.id}/`,
-  ...(hero ? { image: `${site}${hero}` } : {}),
+  ...(ogImage ? { image: `${site}${ogImage}` } : {}),
 };
 ---
 
-<Base title={`${title} | The Founder Edit`} description={description}>
+<Base
+  title={`${title} | The Founder Edit`}
+  description={description}
+  image={ogImage}
+  article={{ publishedTime: published, section: CATEGORIES[category] }}
+>
   <script type="application/ld+json" set:html={JSON.stringify(blogPosting)} />
   <article>
     <header class="post-header">
@@ -44,6 +55,21 @@ const blogPosting = {
       <Content />
     </div>
   </article>
+  {related.length > 0 && (
+    <aside class="related" aria-labelledby="related-heading">
+      <h2 id="related-heading">You might also like</h2>
+      <ul>
+        {related.map((r) => (
+          <li>
+            <a href={`/${r.id}/`}>
+              <span class="related-title">{r.data.title}</span>
+              <span class="meta">{r.data.description}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </aside>
+  )}
   <nav class="post-nav">
     {older ? (
       <a class="nav-card" href={`/${older.id}/`}>
@@ -73,11 +99,27 @@ const blogPosting = {
 .prose :global(blockquote){border-left:3px solid var(--accent);color:var(--ink-soft);margin:1.5em 0;padding:.25em 0 .25em 1.25em;font-style:italic}
 .prose :global(hr){border:none;border-top:1px solid var(--line);width:40%;margin:2.5em auto}
 .prose :global(img){margin:1.5em 0}
+.related{margin-top:3rem;border-top:1px solid var(--line);padding-top:1.5rem}
+.related h2{font-size:1rem;margin:0 0 1rem}
+.related ul{list-style:none;margin:0;padding:0;display:grid;gap:.75rem}
+.related a{display:flex;flex-direction:column;gap:.2rem;color:var(--ink)}
+.related a:hover{text-decoration:none}
+.related a:hover .related-title{color:var(--accent)}
+.related-title{font-weight:600;font-size:.95rem;line-height:1.4}
+.related .meta{font-size:.8rem;line-height:1.45}
 .post-nav{grid-template-columns:1fr 1fr;gap:1rem;margin-top:3.5rem;display:grid}
 .nav-card{border:1px solid var(--line);background:var(--bg-raised);color:var(--ink);border-radius:14px;flex-direction:column;gap:.25rem;padding:1rem 1.15rem;font-size:.85rem;font-weight:600;line-height:1.4;display:flex}
 .nav-card:hover{border-color:var(--accent);text-decoration:none}
 .nav-card.next{text-align:right;align-items:flex-end}
-@media (width<=540px){.post-nav{grid-template-columns:1fr}
+@media (width<=540px){.related{margin-top:3rem;border-top:1px solid var(--line);padding-top:1.5rem}
+.related h2{font-size:1rem;margin:0 0 1rem}
+.related ul{list-style:none;margin:0;padding:0;display:grid;gap:.75rem}
+.related a{display:flex;flex-direction:column;gap:.2rem;color:var(--ink)}
+.related a:hover{text-decoration:none}
+.related a:hover .related-title{color:var(--accent)}
+.related-title{font-weight:600;font-size:.95rem;line-height:1.4}
+.related .meta{font-size:.8rem;line-height:1.45}
+.post-nav{grid-template-columns:1fr}
 .post-header h1{font-size:1.5rem}
 }
 </style>
