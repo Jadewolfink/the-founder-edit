@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700">
+  <defs>
+    <linearGradient id="bgty" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f2a33"/>
+      <stop offset="1" stop-color="#34495a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="700" fill="url(#bgty)"/>
+
+  <!-- gift box -->
+  <g transform="translate(660,250)">
+    <rect x="0" y="80" width="280" height="200" rx="10" fill="#c99a4e" fill-opacity="0.18" stroke="#edebdf" stroke-width="5"/>
+    <rect x="-20" y="30" width="320" height="60" rx="10" fill="#c99a4e" fill-opacity="0.25" stroke="#edebdf" stroke-width="5"/>
+    <rect x="125" y="30" width="30" height="250" fill="#c99a4e"/>
+    <path d="M140 30 C 90 -30, 40 10, 80 30 Z" fill="none" stroke="#c99a4e" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M140 30 C 190 -30, 240 10, 200 30 Z" fill="none" stroke="#c99a4e" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M110 170 c 0 -22 30 -22 30 0 c 0 -22 30 -22 30 0 c 0 25 -30 40 -30 50 c 0 -10 -30 -25 -30 -50 z" fill="#c99a4e"/>
+  </g>
+
+  <!-- chat bubbles (voice notes) spreading out -->
+  <g fill="none" stroke="#edebdf" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M300 170 h150 a20 20 0 0 1 20 20 v50 a20 20 0 0 1 -20 20 h-100 l-30 25 v-25 h-20 a20 20 0 0 1 -20 -20 v-50 a20 20 0 0 1 20 -20 z"/>
+    <path d="M220 400 h150 a20 20 0 0 1 20 20 v50 a20 20 0 0 1 -20 20 h-100 l-30 25 v-25 h-20 a20 20 0 0 1 -20 -20 v-50 a20 20 0 0 1 20 -20 z"/>
+    <path d="M1150 150 h150 a20 20 0 0 1 20 20 v50 a20 20 0 0 1 -20 20 h-20 v25 l-30 -25 h-100 a20 20 0 0 1 -20 -20 v-50 a20 20 0 0 1 20 -20 z"/>
+    <path d="M1230 390 h150 a20 20 0 0 1 20 20 v50 a20 20 0 0 1 -20 20 h-20 v25 l-30 -25 h-100 a20 20 0 0 1 -20 -20 v-50 a20 20 0 0 1 20 -20 z"/>
+  </g>
+  <!-- voice-note waveforms -->
+  <g stroke="#c99a4e" stroke-width="5" stroke-linecap="round">
+    <line x1="330" y1="215" x2="330" y2="215"/><line x1="350" y1="200" x2="350" y2="230"/><line x1="370" y1="192" x2="370" y2="238"/><line x1="390" y1="205" x2="390" y2="225"/><line x1="410" y1="196" x2="410" y2="234"/><line x1="430" y1="208" x2="430" y2="222"/>
+    <line x1="250" y1="445" x2="250" y2="445"/><line x1="270" y1="430" x2="270" y2="460"/><line x1="290" y1="425" x2="290" y2="465"/><line x1="310" y1="436" x2="310" y2="454"/><line x1="330" y1="428" x2="330" y2="462"/><line x1="350" y1="438" x2="350" y2="452"/>
+    <line x1="1180" y1="195" x2="1180" y2="195"/><line x1="1200" y1="180" x2="1200" y2="210"/><line x1="1220" y1="172" x2="1220" y2="218"/><line x1="1240" y1="185" x2="1240" y2="205"/><line x1="1260" y1="176" x2="1260" y2="214"/><line x1="1280" y1="188" x2="1280" y2="202"/>
+    <line x1="1260" y1="435" x2="1260" y2="435"/><line x1="1280" y1="420" x2="1280" y2="450"/><line x1="1300" y1="414" x2="1300" y2="456"/><line x1="1320" y1="425" x2="1320" y2="445"/><line x1="1340" y1="418" x2="1340" y2="452"/><line x1="1360" y1="428" x2="1360" y2="442"/>
+  </g>
+  <!-- dotted lines from gift to bubbles -->
+  <g stroke="#edebdf" stroke-opacity="0.35" stroke-width="3" stroke-dasharray="4 12" fill="none" stroke-linecap="round">
+    <path d="M650 330 Q 560 260 480 230"/><path d="M650 400 Q 520 440 400 450"/>
+    <path d="M950 330 Q 1040 250 1130 210"/><path d="M950 400 Q 1080 440 1210 440"/>
+  </g>
+</svg>
