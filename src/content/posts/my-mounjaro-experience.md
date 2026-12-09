@@ -1,6 +1,7 @@
 ---
 title: "It Was Never About Discipline"
-description: "I was stuck at 60kg for years. After seven weekly Mounjaro injections with my doctor, I'm at 55kg. Here's what it felt like, the side effects, the hair loss, and what I'd tell a friend."
+description: "I was stuck at 60kg for years. After seven weekly Mounjaro injections with my doctor, I'm at 55kg. What it cost me in Malaysia, the side effects, the hair loss, and what I eat now."
+seoTitle: "It Was Never About Discipline: My Mounjaro Experience in Malaysia"
 date: 2026-10-23
 related: ["my-startup-journey-and-its-negative-impact-on-my-health", "i-finally-signed-up-for-counselling"]
 category: wellbeing
@@ -35,6 +36,12 @@ I'm not thinking about food all day anymore. And when I do eat, I get full fast.
 
 For the first time, I wasn't fighting myself at every meal.
 
+## What it cost me
+
+Each Mounjaro pen holds four weekly doses. I got mine through a friend's clinic, and I paid under RM1,500 a pen.
+
+Prices in Malaysia depend on your dose and where you go, so ask your doctor for a quote before you start. And please don't buy it from random online sellers. It's a prescription medicine, and you want to know exactly what you're injecting.
+
 ## What actually happened
 
 I lost 4kg in the first two to three weeks. Faster than anything I'd tried in years.
@@ -64,6 +71,18 @@ Eating less only works if what you eat still feeds you.
 The funny thing is, eating is more fun now than it was before. I eat less, so I eat better. A good steak. Steamed chicken I cook myself. Really good, really clean food, and no food coma afterwards.
 
 ## The questions people ask me
+
+### How much does Mounjaro cost in Malaysia?
+
+I paid under RM1,500 for a pen of four weekly doses, through a friend's clinic. Higher doses cost more, and every clinic prices it differently, so your doctor is the best person to give you a real number.
+
+### Where did I get Mounjaro in Malaysia?
+
+From a doctor at a clinic. Mounjaro needs a prescription here, so you'll see a doctor first, and they decide your dose. Skip the online sellers.
+
+### What do I eat on Mounjaro now?
+
+Normal food, just smaller portions. I haven't cut anything out. I still eat like a Malaysian. I just stop much earlier, and I make sure there's enough protein on the plate.
 
 ### How fast did I lose weight on Mounjaro?
 

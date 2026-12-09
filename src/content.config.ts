@@ -10,6 +10,8 @@ const posts = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/posts' }),
   schema: z.object({
     title: z.string(),
+    // Optional: a longer title for Google and browser tabs only; the page heading keeps `title`.
+    seoTitle: z.string().optional(),
     description: z.string(),
     date: z.coerce.date(),
     category: z.enum(['entrepreneurship', 'wellbeing']),

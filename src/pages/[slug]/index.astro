@@ -37,7 +37,7 @@ const blogPosting = {
 ---
 
 <Base
-  title={`${title} | The Founder Edit`}
+  title={post.data.seoTitle ?? `${title} | The Founder Edit`}
   description={description}
   image={ogImage}
   article={{ publishedTime: published, section: CATEGORIES[category] }}
