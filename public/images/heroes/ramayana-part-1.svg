@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700">
+  <defs>
+    <linearGradient id="bgrm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f2a33"/>
+      <stop offset="1" stop-color="#34495a"/>
+    </linearGradient>
+    <radialGradient id="glowrm" cx="0.5" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#e0b45e" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#e0b45e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="700" fill="url(#bgrm)"/>
+
+  <!-- big curved cinema screen -->
+  <path d="M330 110 Q800 70 1270 110 L1250 430 Q800 395 350 430 Z" fill="url(#glowrm)" stroke="#edebdf" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- sun rising on screen -->
+  <circle cx="800" cy="300" r="70" fill="none" stroke="#e0b45e" stroke-width="5"/>
+  <g stroke="#e0b45e" stroke-width="4" stroke-linecap="round">
+    <line x1="800" y1="200" x2="800" y2="175"/><line x1="871" y1="229" x2="889" y2="211"/>
+    <line x1="900" y1="300" x2="925" y2="300"/><line x1="729" y1="229" x2="711" y2="211"/>
+    <line x1="700" y1="300" x2="675" y2="300"/>
+  </g>
+
+  <!-- bow and arrow -->
+  <g fill="none" stroke="#edebdf" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M560 170 Q470 270 560 370"/>
+    <line x1="560" y1="170" x2="560" y2="370" stroke-width="2.5"/>
+    <line x1="545" y1="270" x2="1040" y2="270" stroke="#e0b45e" stroke-width="4"/>
+    <path d="M1040 270 l-28 -14 m28 14 l-28 14" stroke="#e0b45e" stroke-width="4"/>
+    <path d="M545 270 l-18 -12 m18 12 l-18 12" stroke="#e0b45e" stroke-width="3"/>
+  </g>
+
+  <!-- two seats in front -->
+  <g fill="#0e1418" stroke="#edebdf" stroke-width="4" stroke-linejoin="round">
+    <path d="M650 700 v-150 a28 28 0 0 1 28 -28 h104 a28 28 0 0 1 28 28 v150 z"/>
+    <path d="M830 700 v-150 a28 28 0 0 1 28 -28 h104 a28 28 0 0 1 28 28 v150 z"/>
+  </g>
+  <!-- two heads -->
+  <g fill="#edebdf">
+    <circle cx="730" cy="505" r="38"/>
+    <circle cx="910" cy="500" r="42"/>
+  </g>
+</svg>
