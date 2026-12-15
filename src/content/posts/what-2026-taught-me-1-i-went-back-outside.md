@@ -6,7 +6,7 @@ category: wellbeing
 hero: /images/posts/what-2026-taught-me-1-i-went-back-outside/hero.jpg
 ---
 
-*This is the first of four posts looking back on 2026, and what it taught me.*
+*This is the first of five posts looking back on 2026, and what it taught me.*
 
 The first time I went camping, I was ten.
 
